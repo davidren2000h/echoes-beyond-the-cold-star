@@ -39,23 +39,39 @@
       border-left: 1px solid var(--rule);
       border-right: 1px solid var(--rule);
     }
-    h1 {
-      margin: 0 0 34px;
-      font-size: 2.15rem;
-      font-weight: 700;
+    h1, h2, h3 {
       letter-spacing: 0;
       line-height: 1.35;
     }
-    p {
+    h1 {
+      margin: 0 0 34px;
+      font-size: 2.15rem;
+    }
+    h2 {
+      margin: 2.2em 0 1em;
+      font-size: 1.55rem;
+    }
+    h3 {
+      margin: 1.8em 0 .9em;
+      font-size: 1.25rem;
+    }
+    p, blockquote p {
       margin: 0 0 1.35em;
       text-indent: 2em;
       font-size: 1.04rem;
     }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1.2em;
+      border-left: 3px solid var(--rule);
+      color: var(--muted);
+    }
     .quote {
       color: var(--muted);
     }
-    strong {
-      font-weight: 700;
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: .92em;
     }
     @media (max-width: 640px) {
       main {
@@ -65,7 +81,10 @@
       h1 {
         font-size: 1.7rem;
       }
-      p {
+      h2 {
+        font-size: 1.32rem;
+      }
+      p, blockquote p {
         font-size: 1rem;
       }
     }
@@ -73,6 +92,24 @@
 </head>
 <body>
 <main>
+<h2>第十九轮修改记录：续集框架章节安排恢复为十七章结构（已更改）</h2>
+<p>本轮按指定文本替换《续集框架》中现有<span class="quote">“十、章节安排与主要情节”</span>整节。新版以第一章至第十七章为结构骨架，明确每章的情节任务、知识边界和历史真相揭示顺序，并删除上一轮十五章安排。对应 HTML 已同步生成。</p>
+<h2>第十八轮修改记录：续集框架尾部改为十五章章节安排（已更改）</h2>
+<p>本轮删除《续集框架》尾部原<span class="quote">“十、主要情节与历史真相”</span>和<span class="quote">“十一、章节草案”</span>两个区块，改为新的<span class="quote">“十、章节安排与主要情节”</span>。新版本直接以第一章至第十五章为骨架，将主要情节、知识边界、历史真相揭示顺序和结尾方向合并到同一章节安排中。对应 HTML 已同步生成。</p>
+<h2>第十七轮修改记录：续集框架删除主题问题并调整章节草案编号（已更改）</h2>
+<p>本轮按要求删除《续集框架》中的<span class="quote">“十三、主题问题”</span>整节，并将<span class="quote">“十四、章节草案”</span>改为<span class="quote">“十一、章节草案”</span>。对应 HTML 已同步生成。</p>
+<h2>第十六轮修改记录：续集框架第十部分重构为主要情节与历史真相（已更改）</h2>
+<p>本轮按指定文本删除《续集框架》中原<span class="quote">“十、历史真相的逐步揭示”</span><span class="quote">“十一、主要情节阶段”</span><span class="quote">“十二、结局方向”</span>三部分，改为新的<span class="quote">“十、主要情节与历史真相”</span>。新结构把寒星之前、寒星遗址、不对称前沿、中界星冲突、边界滑坡、陌生文明、未完成转换体、战争考古、斐人杰、迟到内战、废墟带与寒星收束统一放在同一个主要情节区块中。对应 HTML 已同步生成。</p>
+<h2>第十五轮修改记录：续集框架第十至第十二部分按指定文本替换（已更改）</h2>
+<p>本轮根据明确指定文本，替换《续集框架》中<span class="quote">“十、历史真相的逐步揭示”</span>到<span class="quote">“十二、结局方向”</span>的完整区间。替换后，历史真相揭示、主要情节阶段和结局方向三部分以给定内容为准，不再沿用上一轮误改后的章节草案合并方式。对应 HTML 已同步生成。</p>
+<h2>第十四轮修改记录：章节草案第十章合并与后续编号顺延（已更改）</h2>
+<p>本轮修订《续集框架》中的<span class="quote">“章节草案”</span>。原第十章、第十一章、第十二章已合并为新的第十章，内容覆盖<span class="quote">“过渡文明”</span><span class="quote">“地球这个词”</span>和<span class="quote">“普通人与超人”</span>三段推进，其中<span class="quote">“普通人与超人”</span>作为第十章最后小结处理。原第十三章至第十七章依次顺延为第十一章至第十五章。此次只调整框架文档中的章节草案，不改动现有正文文件。</p>
+<h2>第十三轮修改记录：续集框架地球文明称呼统一（已更改）</h2>
+<p>本轮根据框架称呼规则，将《续集框架》中残留的<span class="quote">“旧人工脑”</span>叙述口径统一调整为<span class="quote">“地球文明”</span>。少数表达涉及人工脑代际关系时，改为<span class="quote">“古老人工脑”</span>或<span class="quote">“地球文明的人工脑主体”</span>等更准确说法，避免把文明名称和个体年龄混在一起。对应 HTML 已同步生成。</p>
+<h2>第十二轮修改记录：续集框架地点与命名说明调整（已更改）</h2>
+<p>本轮继续修订《续集框架》的可读性。局部星域结构中的关键地点已改为逐项独立段落，使地球、米洛、寒星遗址、中界星和废墟带各自单独呈现。米洛天体命名传统的说明也已改成写作框架口吻，保留<span class="quote">“米”</span>字系列来自古老语言词根的设定，同时移除明显面向生成工具的命令式表达。</p>
+<h2>第十一轮修改记录：续集框架章节草案同步（已更改）</h2>
+<p>本轮根据全文现有结构修订《续集框架》中的<span class="quote">“主要情节阶段”</span>和<span class="quote">“章节草案”</span>。<span class="quote">“主要情节阶段”</span>已把原第十阶段与第十一阶段合并为新的第十阶段，并将原第十二阶段<span class="quote">“退回起点”</span>吸收到第十阶段末段，作为战争停止后的最终收束；寒星尾声顺延为第十一阶段。<span class="quote">“章节草案”</span>已改为与当前全文一致的<span class="quote">“序”</span>加第一章至第十七章，并将每一章单独成行，避免继续保留十八章旧结构。</p>
 <h2>第十轮修改记录：序文单章同步规则（已更改）</h2>
 <p>本轮根据最新整理后的目录结构，确认<span class="quote">“序”</span>与第一章至第十七章同样属于正文章节体系。已将全文 Markdown 中的<span class="quote">“序”</span>同步回单独章节文件，并重新生成对应 HTML。后续凡是修改全文中的<span class="quote">“序”</span>，也必须同步更新 章节\序.md 与 章节\序.html；凡是从单章重新合并全文，也必须把<span class="quote">“序”</span>纳入固定章节顺序。</p>
 <h1>反馈意见</h1>
