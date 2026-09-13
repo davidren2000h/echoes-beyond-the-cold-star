@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>写作禁忌</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f3ea;
+      --paper: #fffaf0;
+      --ink: #1f1d1a;
+      --muted: #6f675c;
+      --rule: #ded4c3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15130f;
+        --paper: #1f1b15;
+        --ink: #eee3cf;
+        --muted: #b9aa91;
+        --rule: #3a3328;
+      }
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Serif SC", "Source Han Serif SC", "Microsoft YaHei", serif;
+      line-height: 1.92;
+    }
+    main {
+      box-sizing: border-box;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 56px 30px 72px;
+      background: var(--paper);
+      min-height: 100vh;
+      border-left: 1px solid var(--rule);
+      border-right: 1px solid var(--rule);
+    }
+    h1 {
+      margin: 0 0 34px;
+      font-size: 2.15rem;
+      font-weight: 700;
+      letter-spacing: 0;
+      line-height: 1.35;
+    }
+    p {
+      margin: 0 0 1.35em;
+      text-indent: 2em;
+      font-size: 1.04rem;
+    }
+    code {
+      font-family: Consolas, "Microsoft YaHei", monospace;
+      font-size: 0.95em;
+    }
+    .quote {
+      color: var(--muted);
+    }
+    @media (max-width: 640px) {
+      main {
+        padding: 36px 20px 56px;
+        border: 0;
+      }
+      h1 {
+        font-size: 1.7rem;
+      }
+      p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<main>
+<h1>写作禁忌</h1>
+<h2>总原则</h2>
+<p>本文档记录本项目后续写作时必须遵守的文风禁忌。任何章节、框架、人物小传、剧情梗概、设定说明和对话草稿，只要属于《超人列传》续写项目，都应遵守这些规则。若后续生成内容与本文档冲突，以本文档为准。</p>
+<h2>段落规则</h2>
+<p>不许一句短句一行。正文应使用完整段落推进意思，避免把单个判断、单个动作、单个情绪拆成孤立的一行。尤其在叙述设定、人物心理、战争过程和哲学问题时，应让句子在段落内部自然连接，形成有连续思路的叙述。除标题、章节名、铭文、极少数特殊格式外，不要把一句话单独摆成一个段落。</p>
+<p>不许两三句话就是一段。正文应该使用较长段落，让每段承载完整的观察、叙事推进或思想变化。段落可以包含多句，但不能机械堆砌；它应围绕一个明确中心展开，既有信息量，也有节奏。写作时优先使用大段的段落，减少频繁换行带来的碎片感。</p>
+<h2>转折句禁忌</h2>
+<p>不许使用<span class="quote">“不是xxx，而是xxx”</span>这一类句式，也不要使用相近结构来制造廉价转折。包括但不限于<span class="quote">“并不是……而是……”</span><span class="quote">“不是因为……而是因为……”</span><span class="quote">“真正的问题不是……而是……”</span><span class="quote">“重点不是……而是……”</span>。需要表达区分、修正或推进时，应改用更自然的叙述方式，通过前后文关系、具体场景和因果展开完成，而不要依赖这种模板化转折。</p>
+<h2>禁用词语和表达</h2>
+<p>以下词语和表达在本项目中禁止出现，后续生成文本时一个都不许使用：<code>xx的答案很直接</code>、<code>xx的说法很清楚</code>、<code>残酷的真相</code>、<code>结构性的变化</code>、<code>底层逻辑</code>、<code>更狠的</code>、<code>接住你</code>、<code>不绕弯子</code>、<code>xxx反复强调</code>、<code>xxx直言</code>、<code>xxx说的很直白</code>、<code>有意思的地方</code>、<code>有点意思</code>、<code>好玩</code>、<code>很好玩</code>、<code>冲突核心非常具体</code>、<code>xxx原因非常简单</code>、<code>理由很简单</code>。</p>
+<p>禁用范围包括正文、设定说明、人物分析、章节梗概、修改建议和回复说明。若某个表达只是形式相近，也应避免使用。例如不要用<span class="quote">“答案非常直接”</span><span class="quote">“说法已经很明白”</span><span class="quote">“真相很残酷”</span><span class="quote">“逻辑在底层决定”</span><span class="quote">“原因再清楚不过”</span><span class="quote">“冲突的核心很具体”</span>等变体来绕过限制。写作时应选择更具体、更贴合场景的表达。</p>
+<h2>列表禁忌</h2>
+<p>不许使用 bullet。尤其禁止一段话开头只有一句，然后下面跟一大堆 bullet 的写法。后续写作应尽量把信息整合进段落，用连贯叙述呈现人物关系、情节阶段、世界设定和主题问题。确实需要编号管理时，应先确认是否是资料表、索引或清单类文件；小说正文、章节梗概和普通设定说明默认不使用 bullet。</p>
+<h2>文风目标</h2>
+<p>本项目需要的是连续、沉稳、有思想密度的叙述。写作时应避免过度口语化、短视频式表达、提纲式堆点和过度整理感。段落应当像真正的小说设定文、剧情大纲或文学评论一样展开，让读者在一段内部看见因果、情绪、背景和判断的共同推进。</p>
+<h2>提问句式禁忌</h2>
+<p>禁止使用一个总起句后面连续堆叠多个疑问结构的写法，例如<span class="quote">“他们更关心三件事：A 能否如何，B 能否如何，C 有没有可能如何”</span>。类似的<span class="quote">“某某问题包括：能不能、会不会、有没有、是否”</span>也应避免。需要呈现多个思想问题时，应把它们化入人物争论、历史后果、具体选择或叙事判断之中，让疑问自然浮现，而不要写成整齐的模板化问题清单。</p>
+</main>
+</body>
+</html>
