@@ -1,3 +1,64 @@
 本文件只用于记录尚未处理的临时反馈意见。当某条反馈意见已经完整应用到正文后，你必须依次完成以下操作：1）将该反馈意见及实际修改结果记录到《反馈意见.md》中，并同步更新对应的 HTML 文件；2）确认 Markdown 正文、相关 HTML 文件和《反馈意见.md》均已完成修改后，删除本文件中的该条反馈意见。尚未完整应用、存在遗漏或仍需后续处理的反馈意见不得删除。
 // 注意：本说明必须始终位于文件第一行（或最顶部），永久保留，任何情况下都不得删除或修改。
 // 当前文件策略：除根目录《超人列传续写_全文.html》外，不再维护任何 HTML 或 TXT 镜像；上行所述 HTML 同步仅指正文变更后重建全文 HTML。
+
+
+以下是给AI的一个任务，AI需要通过阅读《好文章参考》这篇文章，建立一个Style.md文件来指导后续的写作文风。
+
+Read the Ted Chiang short story provided in the reference materials.
+
+Do NOT imitate Ted Chiang's distinctive authorial voice, phrasing, or passages.
+Instead, analyze the text as an editor and extract general, transferable
+principles of prose craft that can be applied to this novel.
+
+Focus especially on:
+
+1. Information density: how much new information each sentence contributes.
+2. Exposition: how technical or world-building information is introduced
+   without over-explaining.
+3. Sentence and paragraph length and rhythm.
+4. Use of concrete details versus abstract statements.
+5. Use and frequency of adjectives and adverbs.
+6. Use and frequency of metaphors, similes, and other figurative language.
+7. How paragraphs end.
+8. How much the narrator explains characters' emotions and motivations.
+9. How much is left for the reader to infer.
+10. How philosophical ideas are presented without unnecessary thematic
+    summaries or "elevating" ordinary events into statements about humanity,
+    civilization, destiny, history, etc.
+11. Repetition: whether later sentences restate ideas already conveyed.
+12. Transitions between exposition, action, dialogue, and reflection.
+
+Create STYLE.md.
+
+STYLE.md must contain concrete, operational rules rather than vague
+descriptions such as "elegant", "literary", "restrained", or "beautiful".
+
+For example, a useful rule is:
+"If a sentence merely restates an implication already clear from the previous
+sentence, delete it unless the repetition serves a deliberate rhetorical purpose."
+
+A bad rule is:
+"Write with elegant and restrained prose."
+
+For every rule, explain briefly what textual behavior the rule is intended
+to prevent or encourage.
+
+Pay particular attention to preventing common LLM prose problems:
+- redundant exposition
+- explaining implications that readers can infer
+- abstract noun stacking
+- unnecessary adjectives and adverbs
+- decorative metaphors
+- purple prose
+- unnecessary philosophical conclusions
+- thematic summaries at paragraph endings
+- repeated statements of the same idea
+- over-explanation of emotions
+- automatic "beautification" during revision
+
+Do not modify any chapter of the novel.
+Do not modify CANON.md, CHARACTERS.md, TIMELINE.md, OUTLINE.md, or
+OPEN_THREADS.md.
+
+Your only deliverable for this task is STYLE.md.
