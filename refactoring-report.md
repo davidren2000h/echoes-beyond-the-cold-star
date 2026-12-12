@@ -1,5 +1,7 @@
 # 独立原创化重构报告
 
+> 本文件记录第一阶段“解除旧作依赖”的历史工作。它不再作为正文结构、章节迁移或人物戏份的执行依据。当前创作框架以 `outline.md`、`characters.md`、`narrative.md`、`style.md` 和 `memory.md` 为准。
+
 ## 1. 任务状态
 
 本次完成 `Refactoring.md` 要求的前四个阶段：
