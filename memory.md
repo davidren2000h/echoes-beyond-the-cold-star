@@ -12,7 +12,7 @@
 - 一条情感线：安哲与Dan跨越百年的关系；
 - 尾声：重返寒星并回应航路灯；
 - [第一章《无人应答的灯》](./chapters/chapter-01.md) 已有初稿，由作者自行修改；[章节反馈](./chapter_feedback.md) 收录作者原话。
-- [第二章《未来的海岸》](./chapters/chapter-02.md) 已有初稿；第三章起尚未动笔。
+- [第二章《未来的海岸》](./chapters/chapter-02.md)、[第三章《另一个世界》](./chapters/chapter-03.md)、[第四章《共同的祖先》](./chapters/chapter-04.md) 和[第五章《迟到的回答》](./chapters/chapter-05.md) 均已有初稿，全书五章正文已齐。
 
 ## 2. 文件优先级
 
