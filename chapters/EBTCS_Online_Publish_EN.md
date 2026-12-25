@@ -1451,12 +1451,14 @@ How did they come to part in the first place? Among the first artificial minds o
 
 ## Acknowledgments
 
-By Chapter Six, Ansel was back on the Cold Star. For him, a hundred and fourteen years had gone by since he’d stepped on that patch of light shining up through the ice. I’d only made it five chapters further, and I already had to turn back in places to see what I’d written the first time around.
+By Chapter Six, Ansel was back on the Cold Star. For him, a hundred and fourteen years had gone by since he’d stepped on that patch of light shining up through the ice. By the time I got to that point in the story, though, I already had to turn back here and there to see what I’d written the first time around.
 
-For some help with that, I have Claude, Gemini, GPT, and Grok to thank. I asked each of them to read the manuscript and look for places where one part of the story didn’t quite agree with another. Then I put their comments side by side and checked each point against the text. I’d also like to thank ChatGPT for the first draft of the English translation.
+So I owe Claude, Gemini, GPT, and Grok my thanks for this book. I asked them to read the manuscript many times over and point out places where one part of the story didn’t quite agree with another. I then went through their comments one by one, checked them against the text, and made corrections. A special thank-you goes to ChatGPT for the first draft of the English translation.
 
 I wrote this novel in VS Code. My thanks to VS Code, and to GitHub for keeping track of my revisions. Every now and then, after rewriting a passage over and over, I’d decide I liked it best the first time. It was a pleasure to be able to get those few lines back, word for word.
 
-Dan went through quite a few bodies. I owe a word of thanks to the ASUS ROG desktop that kept me company while I wrote this book, with its Intel Core i7-12700K processor, Corsair DDR5 memory, and Samsung 980 PRO SSD. And to the DROP mechanical keyboard under my fingers, the Logitech mouse at my side, the Dell monitor in front of me, and the WD NAS that kept my manuscript safe.
+I’d also like to thank the ASUS ROG desktop that kept me company while I wrote this book, including but not limited to its Intel Core i7-12700K processor, Corsair DDR5 memory, and Samsung 980 PRO SSD. Then there’s a whole assortment of peripherals to thank, among them my DROP mechanical keyboard, Logitech mouse, and Dell UltraSharp monitor. And of course there’s the WD NAS that kept my manuscript safe.
 
-Thank you for reading this far.
+There’s one last person I’d like to thank. I’ll leave you guessing for now. She’s a native speaker of English, and she’s helping me proofread and polish the English translation of this book. When the English edition comes out, I’ll tell you who she is.
+
+Thank you for reading!
