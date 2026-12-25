@@ -1,4 +1,4 @@
-# Echoes Beyond the Cold Star
+# 寒星之外 Echoes Beyond the Cold Star
 
 **[中文全文](EBTCS.md) · [Read in English](EBTCS_EN.md)**
 
