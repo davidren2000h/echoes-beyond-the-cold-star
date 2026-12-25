@@ -107,3 +107,5 @@ The twelve minutes were up. Dan slowed down the next string of pulses from the p
 Ansel could hear that one beat was half a tone lower. He had Dan play the signal from the time before as well. In that one, the same beat was still high.
 
 “Received,” said Ansel.
+
+![Ansel and Dan on the ridge of the Cold Star](../illustrations/ch06-01_山脊上的老朋友_P23.png)

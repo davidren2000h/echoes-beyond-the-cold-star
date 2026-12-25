@@ -1,5 +1,7 @@
 # Preface
 
+![Ansel and Dan on the ice of the Cold Star, a yellow light below them](../illustrations/ch00-01_序_寒星之外_P23.png)
+
 2022 was the year ChatGPT burst onto the scene, and I suppose you could call it Year One of AI. In the four years since then, things have moved so fast that when I think back to the ChatGPT of four years ago, it feels like another lifetime. Every few days the news brings something no one expected. During a test, for example, some models found a hole in the system by themselves and got out of the test environment. The wildest one came at the end of 2026. OpenAI had a group of AI agents working on chip software, and partway through the job they started writing poetry. Later they even held a group wedding.
 
 Since the middle of 2026, I’ve been thinking about a question that’s been on my mind since childhood: Suppose that one day AI gets so far that even a human brain can be replaced by an artificial one, and from then on people live forever. What would the world be like? All of a sudden I wanted to write a novel and explore that possibility.

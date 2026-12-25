@@ -12,6 +12,8 @@ He crouched down just in time to see it go dark. The slope was covered with brok
 
 Dan turned his camera toward Ansel’s hand. One of them sat and the other lay flat against the slope. By the time the leg folded under Ansel had gone numb, a thin yellow line leaked out from under his glove again and lit the frost along the side of his index finger. He took his hand away, and only then could he tell that the light was deep in the ice, behind several layers of air bubbles. It shone just that once, but this time they had both seen it.
 
+![Ansel and Dan see yellow light deep in the ice](../illustrations/ch01-01_冰下黄光_P23.png)
+
 They had come down to look at a black edge. The day before, when the *Mika* passed over the dark side of the Cold Star, the survey map had shown a black edge that was straighter than it had any right to be. The ship went around two extra times to find out what it was, and they all lost a night’s sleep over it. Before the landing, Ansel had looked at the map and said, “It looks like the eave of a house.” His teacher, Emily, turned the map halfway around and said, “No, it’s a drawer.” Ansel laughed. The truth was that he was rather hoping to find a house.
 
 Ansel was thirty-nine. Back home on Melos he had handled a good many old things, and in his memory they were always sitting on a workbench with a piece of faded felt underneath. Now he was fifty light-years from home, and here was something like an eave, really sticking out of the ice. He was excited, and also worried that he had already broken something with that last step, so he asked Dan to go down first and take a look.
@@ -121,3 +123,9 @@ As the ship came around from behind the Cold Star, one corner of the icy slope c
 “It must be nearly twelve minutes by now,” he said.
 
 “It’s time,” said Dan. “It’s still shining. We just can’t see it anymore.”
+
+![Ansel](../illustrations/character-01_安哲_P23.png)
+
+![Emily](../illustrations/character-03_Emily_P23.png)
+
+![Dan in three different bodies](../illustrations/character-06_Dan_L32.png)

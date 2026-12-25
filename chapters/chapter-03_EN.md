@@ -8,6 +8,8 @@ Wenwen’s body was spread across more than half the basin. The boards it used f
 
 When a leaf reached the end of the conveyor, Wenwen first felt, from the east slope, its weight growing lighter bit by bit. Once the leaf had crossed the crack, Wenwen felt from the west slope which edge touched down first. In between there was a short moment when it couldn’t feel the leaf from either side. One face of the leaf was smooth and the other was pressed with fine lines. If it landed on the smooth face, it slid forward a little way in the catcher. If it landed on the lined face, it stopped the moment it touched, and Wenwen felt a small tug. It could easily have worked out whether the leaf would turn over in the air, but it preferred to guess.
 
+![A leaf crosses the crack between the slopes](../illustrations/ch03-01_飞过岩缝的簧片_P23.png)
+
 The leaves were used to press the cold plates tight against the arrays. Thane’s nights were cold enough, but Wenwen’s boards had to be far colder than that for the circuits on them to stay superconducting. Refrigerators sent liquid nitrogen through fine channels in the cold plates. The plates and the bases of the arrays shrank by different amounts as they cooled, and it took the pressure of the leaves to keep them touching. Worn-out leaves went back to the furnace to be melted down and rolled again.
 
 This body hadn’t been made for Wenwen in the first place. Long ago there had been a mine at the bottom of the basin. The mine, the smelter, and the freight station each started out with computers of their own. When the mine was shut down for repairs, the smelter borrowed the mine’s boards to work out the mix for its next batch. Later there were more plants, and the miners just joined up all the boards in the whole basin. Work went wherever there was room for it.
@@ -190,6 +192,8 @@ For the next few hours, empty ships went down and full ones came up, and neither
 
 The whole time, Ben kept his eyes on the west slope. A rig bigger than the ferry, holding up a full rack of cold plates, waited seventeen minutes for them.
 
+![A rig waits with a full rack of cold plates](../illustrations/ch03-02_等待十七分钟的作业架_L32.png)
+
 When the last ferry was about to leave, Max from the advance factory was still at the return station, disconnecting pipes. It told the captain not to wait. There was a small pod docked on the outside wall of the station, and when it was done it could fly up by itself.
 
 Ben agreed, and told Dan, “Draw the pod in too.”
@@ -335,3 +339,7 @@ The rescue craft made a turn, and Max’s lower board slid partway out. Dan quic
 After a while Max asked again, “Is the bottom board still sliding out?”
 
 “No,” said Dan. His hand had never let go.
+
+![Dan holds a slipping board in place for Max](../illustrations/ch03-03_Dan托住Max的计算板_P23.png)
+
+![Max in a maintenance body](../illustrations/character-04_Max_P23.png)

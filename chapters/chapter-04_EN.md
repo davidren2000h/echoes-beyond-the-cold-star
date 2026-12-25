@@ -46,7 +46,11 @@ The tug captain had seen the machines too. “I’ll go over and get in their wa
 
 He moved the tug over the top of the clock. The last few nuts on the base had been taken off, and the alien ship was reaching out with two long arms. The tug dropped lower and stopped right in between.
 
-The arms drew back. The stationmaster quickly sent people out to tighten the nuts again. The first repairman had just climbed onto the base when the alien ship opened fire.
+The arms drew back. The stationmaster quickly sent people out to tighten the nuts again.
+
+![The calibration clock at the jump station](../illustrations/ch04-01_跃迁站上的校准钟_L32.png)
+
+The first repairman had just climbed onto the base when the alien ship opened fire.
 
 The tug was hit and went spinning away from the top of the clock. Ben ordered the two escorts to drive the alien ship off. By the time the tug captain had his ship steady and wanted to go back for the repairman, the two sides were already firing at each other across the station.
 
@@ -329,3 +333,5 @@ Ansel turned back to the first page of the register of departures from Earth. He
 He sent Dan the page he had just found.
 
 “They came from Earth too,” he said.
+
+![Two records six thousand years apart](../illustrations/ch04-02_两份相隔六千年的记录_P23.png)

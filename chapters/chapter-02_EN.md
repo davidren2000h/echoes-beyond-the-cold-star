@@ -6,6 +6,8 @@ The sea drew back down the mountainside outside the restaurant window, until the
 
 There was no sea yet in Basin Three on Thane. More than fifty years had gone by since Ansel and Dan found the lamp on the Cold Star. For the last eight of them, the Melians, as the people of Melos were called, had been warming Thane, hoping to make a home on this planet. The architect had laid the sea of a hundred-odd years from now over the real view outside, to show Ben how high the water would come once the ice and snow on the mountains around them had melted.
 
+![A future sea overlaid on the valley outside the window](../illustrations/ch02-01_窗里的海_L32.png)
+
 “What about fifty years from today?” Ben asked. “How much water will there be by then?”
 
 “Nowhere near the steps. In spring it might be this deep at the foot of the mountain.” She pointed to her ankle. “In the daytime you’d have to walk around it. After dark, once it’s frozen solid, you could take the shortcut home across the ice.”
@@ -162,6 +164,8 @@ Ben waited until both people had their helmets sealed before he let the demoliti
 
 As the vehicle backed out from under the overhang, the opposite slope was still falling away. In the survey camera, Ben saw a crack that ran from under the old rack all the way to the other side. A length of gray band stuck out of the broken face, and it was carrying thin silver strips, one after another, toward the gap. At the end of the band, each strip dropped off. On the far side there was nothing left to catch them.
 
+![Silver strips fall into a gap during the rescue in the riverbed](../illustrations/ch02-02_让河给人让路_L32.png)
+
 At the fork at the top of the slope, left was the dock and right was the north slope. There were still a few empty foundations over there. If they set the gauge cabin on one of them, it would have air and power. But the north slope ran on the same network of pipes as the rest of the basin. Ben called up the chart the factory used to watch the network. The pressure was normal in every line on the north slope. Then he tapped the heating pipe under the overhang.
 
 “Left,” he said. “To the dock.”
@@ -175,3 +179,5 @@ Ben called the fleet and had the ferries come down in groups to pick people up.
 While the first group was on its way up to orbit, the architect moved the restaurant to the dock and connected an airlock, so that people waiting for a ship could use it. By her original plan, the restaurant would back up one row each time the water reached the door, one move every few decades. In a single afternoon it had gone all the way to the top of the slope.
 
 Down below, the orbiting mirrors moved their light from the glass furnace to the empty riverbed. The ice on the riverbed lit up one stretch at a time. The light passed from one fallen rib to the next, turned the corner, and shone in under the overhang.
+
+![Ben](../illustrations/character-02_Ben_P23.png)

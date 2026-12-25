@@ -1,5 +1,7 @@
 # Preface
 
+![Ansel and Dan on the ice of the Cold Star, a yellow light below them](../illustrations/ch00-01_序_寒星之外_L169.png)
+
 2022 was the year ChatGPT burst onto the scene, and I suppose you could call it Year One of AI. In the four years since then, things have moved so fast that when I think back to the ChatGPT of four years ago, it feels like another lifetime. Every few days the news brings something no one expected. During a test, for example, some models found a hole in the system by themselves and got out of the test environment. The wildest one came at the end of 2026. OpenAI had a group of AI agents working on chip software, and partway through the job they started writing poetry. Later they even held a group wedding.
 
 Since the middle of 2026, I’ve been thinking about a question that’s been on my mind since childhood: Suppose that one day AI gets so far that even a human brain can be replaced by an artificial one, and from then on people live forever. What would the world be like? All of a sudden I wanted to write a novel and explore that possibility.
@@ -34,6 +36,8 @@ He crouched down just in time to see it go dark. The slope was covered with brok
 “My light’s been off the whole time. The glow came from below.”
 
 Dan turned his camera toward Ansel’s hand. One of them sat and the other lay flat against the slope. By the time the leg folded under Ansel had gone numb, a thin yellow line leaked out from under his glove again and lit the frost along the side of his index finger. He took his hand away, and only then could he tell that the light was deep in the ice, behind several layers of air bubbles. It shone just that once, but this time they had both seen it.
+
+![Ansel and Dan see yellow light deep in the ice](../illustrations/ch01-01_冰下黄光_P23.png)
 
 They had come down to look at a black edge. The day before, when the *Mika* passed over the dark side of the Cold Star, the survey map had shown a black edge that was straighter than it had any right to be. The ship went around two extra times to find out what it was, and they all lost a night’s sleep over it. Before the landing, Ansel had looked at the map and said, “It looks like the eave of a house.” His teacher, Emily, turned the map halfway around and said, “No, it’s a drawer.” Ansel laughed. The truth was that he was rather hoping to find a house.
 
@@ -145,6 +149,12 @@ As the ship came around from behind the Cold Star, one corner of the icy slope c
 
 “It’s time,” said Dan. “It’s still shining. We just can’t see it anymore.”
 
+![Ansel](../illustrations/character-01_安哲_P23.png)
+
+![Emily](../illustrations/character-03_Emily_P23.png)
+
+![Dan in three different bodies](../illustrations/character-06_Dan_L32.png)
+
 # Chapter Two: The Shore to Come
 
 The first time Ben saw the sea on Thane, the architect sitting across from him thought the water had come up too high, so she reached out and turned it back forty years.
@@ -152,6 +162,8 @@ The first time Ben saw the sea on Thane, the architect sitting across from him t
 The sea drew back down the mountainside outside the restaurant window, until the waves were just reaching the second of the black stone steps. A supply truck drove up out of the water with a full load of gravel, perfectly dry.
 
 There was no sea yet in Basin Three on Thane. More than fifty years had gone by since Ansel and Dan found the lamp on the Cold Star. For the last eight of them, the Melians, as the people of Melos were called, had been warming Thane, hoping to make a home on this planet. The architect had laid the sea of a hundred-odd years from now over the real view outside, to show Ben how high the water would come once the ice and snow on the mountains around them had melted.
+
+![A future sea overlaid on the valley outside the window](../illustrations/ch02-01_窗里的海_L32.png)
 
 “What about fifty years from today?” Ben asked. “How much water will there be by then?”
 
@@ -309,6 +321,8 @@ Ben waited until both people had their helmets sealed before he let the demoliti
 
 As the vehicle backed out from under the overhang, the opposite slope was still falling away. In the survey camera, Ben saw a crack that ran from under the old rack all the way to the other side. A length of gray band stuck out of the broken face, and it was carrying thin silver strips, one after another, toward the gap. At the end of the band, each strip dropped off. On the far side there was nothing left to catch them.
 
+![Silver strips fall into a gap during the rescue in the riverbed](../illustrations/ch02-02_让河给人让路_L32.png)
+
 At the fork at the top of the slope, left was the dock and right was the north slope. There were still a few empty foundations over there. If they set the gauge cabin on one of them, it would have air and power. But the north slope ran on the same network of pipes as the rest of the basin. Ben called up the chart the factory used to watch the network. The pressure was normal in every line on the north slope. Then he tapped the heating pipe under the overhang.
 
 “Left,” he said. “To the dock.”
@@ -323,6 +337,8 @@ While the first group was on its way up to orbit, the architect moved the restau
 
 Down below, the orbiting mirrors moved their light from the glass furnace to the empty riverbed. The ice on the riverbed lit up one stretch at a time. The light passed from one fallen rib to the next, turned the corner, and shone in under the overhang.
 
+![Ben](../illustrations/character-02_Ben_P23.png)
+
 # Chapter Three: Another World (Part 1)
 
 Every time a leaf flew across the crack, Wenwen liked to guess which side it would land on.
@@ -332,6 +348,8 @@ In Basin Three on Thane, under the same rock overhang where the gauge cabin stoo
 Wenwen’s body was spread across more than half the basin. The boards it used for thinking were buried row upon row in the rock under the east and west slopes, in two great arrays. The east array ran the mill and the conveyor, and the west array ran the catcher. The two machines sat close together on either side of the crack, but the arrays that ran them had the whole valley between them.
 
 When a leaf reached the end of the conveyor, Wenwen first felt, from the east slope, its weight growing lighter bit by bit. Once the leaf had crossed the crack, Wenwen felt from the west slope which edge touched down first. In between there was a short moment when it couldn’t feel the leaf from either side. One face of the leaf was smooth and the other was pressed with fine lines. If it landed on the smooth face, it slid forward a little way in the catcher. If it landed on the lined face, it stopped the moment it touched, and Wenwen felt a small tug. It could easily have worked out whether the leaf would turn over in the air, but it preferred to guess.
+
+![A leaf crosses the crack between the slopes](../illustrations/ch03-01_飞过岩缝的簧片_P23.png)
 
 The leaves were used to press the cold plates tight against the arrays. Thane’s nights were cold enough, but Wenwen’s boards had to be far colder than that for the circuits on them to stay superconducting. Refrigerators sent liquid nitrogen through fine channels in the cold plates. The plates and the bases of the arrays shrank by different amounts as they cooled, and it took the pressure of the leaves to keep them touching. Worn-out leaves went back to the furnace to be melted down and rolled again.
 
@@ -517,6 +535,8 @@ For the next few hours, empty ships went down and full ones came up, and neither
 
 The whole time, Ben kept his eyes on the west slope. A rig bigger than the ferry, holding up a full rack of cold plates, waited seventeen minutes for them.
 
+![A rig waits with a full rack of cold plates](../illustrations/ch03-02_等待十七分钟的作业架_L32.png)
+
 When the last ferry was about to leave, Max from the advance factory was still at the return station, disconnecting pipes. It told the captain not to wait. There was a small pod docked on the outside wall of the station, and when it was done it could fly up by itself.
 
 Ben agreed, and told Dan, “Draw the pod in too.”
@@ -663,6 +683,10 @@ After a while Max asked again, “Is the bottom board still sliding out?”
 
 “No,” said Dan. His hand had never let go.
 
+![Dan holds a slipping board in place for Max](../illustrations/ch03-03_Dan托住Max的计算板_P23.png)
+
+![Max in a maintenance body](../illustrations/character-04_Max_P23.png)
+
 # Chapter Four: The Extra Half Beat (Part 1)
 
 After the rescue craft left Basin Three with Max on board, the alien ship went on carrying cold plates to the west slope. Ben watched until the last rig had been taken back into the ship’s belly, and only then went to get some rest.
@@ -711,7 +735,11 @@ The tug captain had seen the machines too. “I’ll go over and get in their wa
 
 He moved the tug over the top of the clock. The last few nuts on the base had been taken off, and the alien ship was reaching out with two long arms. The tug dropped lower and stopped right in between.
 
-The arms drew back. The stationmaster quickly sent people out to tighten the nuts again. The first repairman had just climbed onto the base when the alien ship opened fire.
+The arms drew back. The stationmaster quickly sent people out to tighten the nuts again.
+
+![The calibration clock at the jump station](../illustrations/ch04-01_跃迁站上的校准钟_L32.png)
+
+The first repairman had just climbed onto the base when the alien ship opened fire.
 
 The tug was hit and went spinning away from the top of the clock. Ben ordered the two escorts to drive the alien ship off. By the time the tug captain had his ship steady and wanted to go back for the repairman, the two sides were already firing at each other across the station.
 
@@ -997,6 +1025,8 @@ He sent Dan the page he had just found.
 
 “They came from Earth too,” he said.
 
+![Two records six thousand years apart](../illustrations/ch04-02_两份相隔六千年的记录_P23.png)
+
 # Chapter Five: A New Home Behind the Mountain (Part 1)
 
 Ansel laid Melos’s waybill and the Cold Reach’s installation order side by side on the restoration bench. More than six thousand years ago, the ancestors of the two sides had done a job together on the Cold Star. One side brought a lamp, and the other put it up on the mountain.
@@ -1112,6 +1142,8 @@ He couldn’t help moving his hands closer together. Even when the two palms wer
 Dan connected the feeling in both his palms to Wenwen as well. He picked up the leaf beside him, tipped his left hand, and let it slide into his right.
 
 “That fast?” said Wenwen. “If it’s that fast, I don’t even have time to guess which side is down.”
+
+![A leaf passes from one hand to another](../illustrations/ch05-01_簧片从一只手到另一只手_P23.png)
 
 Dan later took that leaf back to Melos and gave it to Ansel. The next time he came to Thane, he read Wenwen a letter from him.
 
@@ -1255,6 +1287,8 @@ Wenwen found, in the records from the new place, the moment when the corner of t
 
 The slab was resting safely on its new stand. As soon as the rig reported that its arm was empty, Dan began to record, as he had promised.
 
+![The slab on its new stand behind the mountain](../illustrations/ch05-02_山背后的新家_P23.png)
+
 When the half minute was up, Dan wanted to send the recording over, but he couldn’t get through to Wenwen.
 
 “Wenwen?”
@@ -1290,6 +1324,8 @@ Wenwen died in the move.
 In the half minute that Dan recorded, the mill was still running, and leaves were dropping into the catcher, one after another.
 
 On the line for the recipient of this recording, Dan filled in Wenwen’s name.
+
+![A cross section of the basin where Wenwen lives](../illustrations/character-05_文文_P23.png)
 
 # Chapter Six: A Late Reply
 
@@ -1400,6 +1436,8 @@ The twelve minutes were up. Dan slowed down the next string of pulses from the p
 Ansel could hear that one beat was half a tone lower. He had Dan play the signal from the time before as well. In that one, the same beat was still high.
 
 “Received,” said Ansel.
+
+![Ansel and Dan on the ridge of the Cold Star](../illustrations/ch06-01_山脊上的老朋友_P23.png)
 
 # Afterword
 

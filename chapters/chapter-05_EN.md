@@ -114,6 +114,8 @@ Dan connected the feeling in both his palms to Wenwen as well. He picked up the 
 
 “That fast?” said Wenwen. “If it’s that fast, I don’t even have time to guess which side is down.”
 
+![A leaf passes from one hand to another](../illustrations/ch05-01_簧片从一只手到另一只手_P23.png)
+
 Dan later took that leaf back to Melos and gave it to Ansel. The next time he came to Thane, he read Wenwen a letter from him.
 
 “‘. . . Next time you go to Thane, ask the one under Basin Three for me: are the two sides of the leaf made differently so that it will always land the same way up?’”
@@ -254,6 +256,8 @@ Wenwen found, in the records from the new place, the moment when the corner of t
 
 The slab was resting safely on its new stand. As soon as the rig reported that its arm was empty, Dan began to record, as he had promised.
 
+![The slab on its new stand behind the mountain](../illustrations/ch05-02_山背后的新家_P23.png)
+
 When the half minute was up, Dan wanted to send the recording over, but he couldn’t get through to Wenwen.
 
 “Wenwen?”
@@ -289,3 +293,5 @@ Wenwen died in the move.
 In the half minute that Dan recorded, the mill was still running, and leaves were dropping into the catcher, one after another.
 
 On the line for the recipient of this recording, Dan filled in Wenwen’s name.
+
+![A cross section of the basin where Wenwen lives](../illustrations/character-05_文文_P23.png)
