@@ -16,7 +16,9 @@ When an artificial mind’s body gets old, it can change to another one and go o
 
 And the lamp, did it ever get its answer? For that, please read on.
 
-One last thing. I had some help from AI in writing this novel. It helped me keep track of the story as a whole, checking for contradictions and making sure I kept the characters consistent from one chapter to the next. It also helped me check the dates and technical details and did the first draft of the English translation. It even caught some of the obvious mistakes I make when I type too fast, like writing “the end of the year” when I meant “the middle of the year.”
+One last thing. I had some help from AI in writing this novel. It helped me keep track of the story as a whole, checking for contradictions and making sure I kept the characters consistent from one chapter to the next. It also helped me check the dates and technical details. It even caught some of the obvious mistakes I make when I type too fast, like writing “the end of the year” when I meant “the middle of the year.”
+
+As for the English version, I used AI to translate the first draft, but I’ve asked a native English speaker to proofread it and polish the prose. Once she’s finished, I’ll publish the final English version.
 
 
 # Chapter One: The Lamp That No One Answered
