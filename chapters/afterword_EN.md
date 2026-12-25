@@ -8,4 +8,14 @@ Many people made the change, but some didn’t want to. Those who didn’t want 
 
 How did they come to part in the first place? Among the first artificial minds of the Cold Reach, were there perhaps some who had once been human? None of that is in this book, because it is another story. I haven’t written about how the two sides got along after the war, either. If I get the chance, perhaps I will go on with it someday.
 
+## Acknowledgments
+
+By Chapter Six, Ansel was back on the Cold Star. For him, a hundred and fourteen years had gone by since he’d stepped on that patch of light shining up through the ice. I’d only made it five chapters further, and I already had to turn back in places to see what I’d written the first time around.
+
+For some help with that, I have Claude, Gemini, GPT, and Grok to thank. I asked each of them to read the manuscript and look for places where one part of the story didn’t quite agree with another. Then I put their comments side by side and checked each point against the text. I’d also like to thank ChatGPT for the first draft of the English translation.
+
+I wrote this novel in VS Code. My thanks to VS Code, and to GitHub for keeping track of my revisions. Every now and then, after rewriting a passage over and over, I’d decide I liked it best the first time. It was a pleasure to be able to get those few lines back, word for word.
+
+Dan went through quite a few bodies. I owe a word of thanks to the ASUS ROG desktop that kept me company while I wrote this book, with its Intel Core i7-12700K processor, Corsair DDR5 memory, and Samsung 980 PRO SSD. And to the DROP mechanical keyboard under my fingers, the Logitech mouse at my side, the Dell monitor in front of me, and the WD NAS that kept my manuscript safe.
+
 Thank you for reading this far.
